@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="a12b0b7f5f152f32d3952a7563e697048947a0ee" content="a12b0b7f5f152f32d3952a7563e697048947a0ee" />
+<title>Watch Ad & Earn</title>
+<style>
+body{
+font-family: Arial;
+text-align:center;
+margin-top:100px;
+background:#f5f5f5;
+}
+
+button{
+padding:15px 35px;
+font-size:18px;
+background:#4CAF50;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+#reward{
+margin-top:20px;
+font-size:20px;
+color:green;
+display:none;
+}
+
+#timer{
+margin-top:15px;
+font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Watch Video Ad & Earn Points</h2>
+
+<button onclick="watchAd()">Watch Ad</button>
+
+<div id="timer"></div>
+<div id="reward">✅ You earned 10 points!</div>
+
+<script>
+
+function watchAd(){
+
+window.open("YOUR_HILLTOPADS_LINK","_blank");
+
+let time = 5;
+
+document.getElementById("timer").innerHTML = "Please wait " + time + " seconds...";
+
+let countdown = setInterval(function(){
+
+time--;
+
+document.getElementById("timer").innerHTML = "Please wait " + time + " seconds...";
+
+if(time <= 0){
+
+clearInterval(countdown);
+
+document.getElementById("timer").innerHTML = "";
+document.getElementById("reward").style.display = "block";
+
+}
+
+},1000);
+
+}
+
+</script>
+
+</body>
+</html>
